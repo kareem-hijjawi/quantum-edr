@@ -1,0 +1,4 @@
+{"process":"powershell.exe","network":1,"file":0,"registry":1}
+{"process":"cmd.exe","network":0,"file":1,"registry":0}
+{"process":"chrome.exe","network":1,"file":1,"registry":1}
+{"process":"Edgr.exe","network":0,"file":0,"registry":0}
